@@ -86,7 +86,6 @@ func startPreparedWindowsFFmpegCapture(ctx context.Context, cfg CaptureConfig, s
 		"-preset", "ultrafast",
 		"-tune", "zerolatency",
 		"-profile:v", "high",
-		"-level:v", "4.1",
 		"-b:v", fmt.Sprintf("%dk", bitrate),
 		"-maxrate", fmt.Sprintf("%dk", bitrate),
 		"-bufsize", fmt.Sprintf("%dk", bitrate*2),

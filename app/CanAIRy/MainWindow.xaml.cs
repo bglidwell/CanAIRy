@@ -35,6 +35,7 @@ public partial class MainWindow : Window
         FpsBox.SelectedIndex = _settings.FramesPerSecond == 60 ? 1 : 0;
         BitrateBox.SelectedIndex = _settings.BitrateKbps switch { 4500 => 1, 8000 => 2, _ => 0 };
         CursorCheck.IsChecked = _settings.ShowCursor;
+        FpsBox.SelectionChanged += (_, _) => SaveSettings();
 
         _appIcon = LoadAppIcon();
         _trayIcon = new Forms.NotifyIcon
@@ -224,6 +225,7 @@ public partial class MainWindow : Window
         StopButton.IsEnabled = running;
         ReceiverBox.IsEnabled = !running;
         SourceBox.IsEnabled = !running;
+        FpsBox.IsEnabled = !running;
     }
 
     private void SaveSettings()

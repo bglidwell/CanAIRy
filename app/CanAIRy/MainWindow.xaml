@@ -105,7 +105,10 @@
               </StackPanel>
               <StackPanel Grid.Column="2">
                 <TextBlock Text="Frame rate" FontWeight="SemiBold" FontSize="12" Margin="0,0,0,5" />
-                <ComboBox x:Name="FpsBox" MinHeight="44" SelectedIndex="0"><ComboBoxItem Content="30 fps" Tag="30" /><ComboBoxItem Content="60 fps" Tag="60" /></ComboBox>
+                <ComboBox x:Name="FpsBox" MinHeight="44" SelectedIndex="0" ToolTip="Target frame rate for the next cast">
+                  <ComboBoxItem Content="30 fps" Tag="30" />
+                  <ComboBoxItem Content="60 fps" Tag="60" />
+                </ComboBox>
               </StackPanel>
               <StackPanel Grid.Column="4">
                 <TextBlock Text="Quality" FontWeight="SemiBold" FontSize="12" Margin="0,0,0,5" />
