@@ -64,8 +64,9 @@ Versions before this updater was introduced need one manual installation.
 1. Connect the Windows PC and Apple TV to the same local network.
 2. Open CanAIRy and select the destination Apple TV.
 3. Choose a screen or application window.
-4. Select **Start casting** and enter the Apple TV PIN if prompted.
-5. Use the CanAIRy tray menu to stop casting or switch sources later.
+4. For smoother motion, select **Picture → Frame rate → 60 fps** before starting the cast. The default is **30 fps**. CanAIRy remembers your choice.
+5. Select **Start casting** and enter the Apple TV PIN if prompted.
+6. Use the CanAIRy tray menu to stop casting or switch sources later.
 
 ## Build from source
 
